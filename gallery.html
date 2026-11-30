@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light only">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ad breakdowns | Shahryar Malik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F3EFE4;--card:#FFFDF7;--ink:#101014;--muted:#55555F;--line:#101014;--blue:#2437FF;--hl:#FFE14A;
+--disp:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+header{padding:56px 0 30px}
+h1{font-family:var(--disp);font-stretch:68%;font-weight:850;text-transform:uppercase;line-height:.9;font-size:clamp(52px,9vw,124px);margin:0}
+mark{color:var(--ink);background:linear-gradient(var(--hl),var(--hl)) 0 90%/100% .5em no-repeat;padding:0 .04em}
+header p{max-width:60ch;color:var(--muted);font-size:19px;margin:20px 0 0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:18px 0 26px;border-bottom:2px solid var(--line)}
+.chip{font:600 16px var(--body);padding:10px 20px;border:2px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;transition:all .2s}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.hint{margin-left:auto;color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:30px;padding:34px 0 80px}
+.card{margin:0;transition:transform .3s}.card:hover{transform:translateY(-6px)}
+.card[hidden]{display:none}
+.card button{display:block;width:100%;padding:0;border:2px solid var(--line);background:var(--card);cursor:zoom-in;box-shadow:8px 8px 0 var(--blue)}
+.card img{display:block;width:100%;height:auto}
+figcaption{padding:18px 4px 0}figcaption b{display:block;font:800 26px/1 var(--disp);font-stretch:68%;text-transform:uppercase}figcaption span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+footer{border-top:2px solid var(--line);padding:26px 0 48px;color:var(--muted);font-size:15px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,8,16,.95);display:none;flex-direction:column;align-items:center;justify-content:center;padding:calc(56px + env(safe-area-inset-top,0px)) 12px calc(70px + env(safe-area-inset-bottom,0px))}
+.lb.on{display:flex}.lb img{max-width:96vw;max-height:calc(100vh - 150px);width:auto;height:auto;display:block;background:#fff}
+.lb .cap{color:#fff;margin-top:12px;font-size:16px;text-align:center}
+.lb button{position:fixed;font:600 16px var(--body);border:0;border-radius:999px;background:#fff;color:#101014;padding:12px 22px;cursor:pointer}
+.lb .x{top:calc(14px + env(safe-area-inset-top,0px));right:16px}.lb .pv{left:16px;top:50%}.lb .nx{right:16px;top:50%}
+.lb .ct{position:fixed;top:calc(22px + env(safe-area-inset-top,0px));left:20px;color:#fff;font-size:16px}
+@media (max-width:700px){.lb .pv,.lb .nx{top:auto;bottom:calc(14px + env(safe-area-inset-bottom,0px))}.hint{margin-left:0;width:100%}}
+</style></head><body>
+<div class="wrap"><header><h1>Ad <mark>breakdowns</mark></h1>
+<p>Fourteen real ads, each broken into the parts that make it work. Tap any image to open it large, then use the arrow keys or the buttons to move through them.</p></header>
+<div class="bar" role="group" aria-label="Filter"><button class="chip" data-f="all" aria-pressed="true">All 14</button><button class="chip" data-f="hype" aria-pressed="false">Hype Nation</button><button class="chip" data-f="flex" aria-pressed="false">Flex</button><a class="hint" href="index.html" style="color:inherit">Back to portfolio</a></div>
+<main class="grid" id="grid">
+<figure class="card" data-g="hype" data-i="0"><button type="button" aria-label="Open Black on Black"><img loading="lazy" src="images/g-b2d141fb4a.jpg" alt="Breakdown of the Black on Black ad"></button><figcaption><b>Black on Black</b><span>Hype Nation · Shine, POV</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="1"><button type="button" aria-label="Open Emerald Vision"><img loading="lazy" src="images/g-7e2afa3459.jpg" alt="Breakdown of the Emerald Vision ad"></button><figcaption><b>Emerald Vision</b><span>Hype Nation · Shine, colour</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="2"><button type="button" aria-label="Open Heavy Cuban"><img loading="lazy" src="images/g-b8554df1f7.jpg" alt="Breakdown of the Heavy Cuban ad"></button><figcaption><b>Heavy Cuban</b><span>Hype Nation · Proof</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="3"><button type="button" aria-label="Open Hand Set Stones"><img loading="lazy" src="images/g-a0e8a6bd0c.jpg" alt="Breakdown of the Hand Set Stones ad"></button><figcaption><b>Hand Set Stones</b><span>Hype Nation · Craft</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="4"><button type="button" aria-label="Open Limited Pieces"><img loading="lazy" src="images/g-9e12abf8b3.jpg" alt="Breakdown of the Limited Pieces ad"></button><figcaption><b>Limited Pieces</b><span>Hype Nation · Scarcity</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="5"><button type="button" aria-label="Open Certificate of Authenticity"><img loading="lazy" src="images/g-6e4955ce86.jpg" alt="Breakdown of the Certificate of Authenticity ad"></button><figcaption><b>Certificate of Authenticity</b><span>Hype Nation · Trust</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="6"><button type="button" aria-label="Open Moissanite Verified"><img loading="lazy" src="images/g-ae676c87d5.jpg" alt="Breakdown of the Moissanite Verified ad"></button><figcaption><b>Moissanite Verified</b><span>Hype Nation · Proof</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="7"><button type="button" aria-label="Open Every Outfit, Every Occasion"><img loading="lazy" src="images/g-070c89d154.jpg" alt="Breakdown of the Every Outfit, Every Occasion ad"></button><figcaption><b>Every Outfit, Every Occasion</b><span>Hype Nation · Versatility</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="8"><button type="button" aria-label="Open 547K-view reel"><img loading="lazy" src="images/g-b39bbba068.jpg" alt="Breakdown of the 547K-view reel ad"></button><figcaption><b>547K-view reel</b><span>Hype Nation · Reach</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="9"><button type="button" aria-label="Open 539K-view reel"><img loading="lazy" src="images/g-1008d2ddd7.jpg" alt="Breakdown of the 539K-view reel ad"></button><figcaption><b>539K-view reel</b><span>Hype Nation · Reach</span></figcaption></figure>
+<figure class="card" data-g="hype" data-i="10"><button type="button" aria-label="Open 504K-view reel"><img loading="lazy" src="images/g-b82708552c.jpg" alt="Breakdown of the 504K-view reel ad"></button><figcaption><b>504K-view reel</b><span>Hype Nation · Reach</span></figcaption></figure>
+<figure class="card" data-g="flex" data-i="11"><button type="button" aria-label="Open Bumps & Scratches"><img loading="lazy" src="images/g-a9a1303bd6.jpg" alt="Breakdown of the Bumps & Scratches ad"></button><figcaption><b>Bumps & Scratches</b><span>Flex · Problem-first hook</span></figcaption></figure>
+<figure class="card" data-g="flex" data-i="12"><button type="button" aria-label="Open 99% of the time"><img loading="lazy" src="images/g-31a95bd1d0.jpg" alt="Breakdown of the 99% of the time ad"></button><figcaption><b>99% of the time</b><span>Flex · Statistic hook</span></figcaption></figure>
+<figure class="card" data-g="flex" data-i="13"><button type="button" aria-label="Open Better Together"><img loading="lazy" src="images/g-9501e96a1d.jpg" alt="Breakdown of the Better Together ad"></button><figcaption><b>Better Together</b><span>Flex · Bundle</span></figcaption></figure>
+</main>
+<footer><span><a href="index.html">Back to portfolio</a> | shahryaramalik@gmail.com</span><span>Views are Instagram’s own count. ROAS figures come from Meta Ads Manager.</span></footer></div>
+<div class="lb" id="lb" role="dialog" aria-label="Ad breakdown"><div class="ct" id="ct"></div><button class="x" id="x" type="button">Close</button><button class="pv" id="pv" type="button">Back</button><img id="li" alt=""><div class="cap" id="lc"></div><button class="nx" id="nx" type="button">Next</button></div>
+<script>
+(function(){
+var d=document,cards=[].slice.call(d.querySelectorAll('.card')),lb=d.getElementById('lb'),li=d.getElementById('li'),lc=d.getElementById('lc'),ct=d.getElementById('ct');
+var vis=function(){return cards.filter(function(c){return !c.hidden})},cur=0;
+d.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){
+ d.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ cards.forEach(function(c){c.hidden=!(b.dataset.f==='all'||c.dataset.g===b.dataset.f)})})});
+function show(n){var v=vis();cur=(n+v.length)%v.length;var c=v[cur];li.src=c.querySelector('img').src;li.alt=c.querySelector('img').alt;lc.textContent=c.querySelector('b').textContent+' · '+c.querySelector('span').textContent;ct.textContent=(cur+1)+' of '+v.length}
+cards.forEach(function(c){c.querySelector('button').addEventListener('click',function(){show(vis().indexOf(c));lb.classList.add('on')})});
+d.getElementById('x').onclick=function(){lb.classList.remove('on')};
+d.getElementById('pv').onclick=function(){show(cur-1)};d.getElementById('nx').onclick=function(){show(cur+1)};
+d.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+var sx=0;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
+})();
+</script></body></html>
